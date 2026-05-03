@@ -4,7 +4,10 @@
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello, World!");
+            string producto = ProductHelper.ObtenerEtiquetaProducto(1, "Azucar", 1100);
+            Console.WriteLine(producto);
+            string producto2 = ProductHelper.ObtenerEtiquetaProducto(13, "Pan", 500);
+            Console.WriteLine(producto2);
         }
     }
 }
