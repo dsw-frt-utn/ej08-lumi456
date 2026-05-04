@@ -15,6 +15,12 @@
             Console.WriteLine(venta1);
             string venta2 = Problema2.CrearResumenVenta(2, "Pan", 0, 500);
             Console.WriteLine(venta2);
+
+            //Problema 3
+            Product p = new Product();
+            p.SetDescription("Original");
+            string resultado = Problema3.CompararCopias(2, p);
+            Console.WriteLine(resultado);
         }
     }
 }
