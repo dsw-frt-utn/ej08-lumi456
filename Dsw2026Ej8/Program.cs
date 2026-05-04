@@ -21,6 +21,16 @@
             p.SetDescription("Original");
             string resultado = Problema3.CompararCopias(2, p);
             Console.WriteLine(resultado);
+
+            //Problema 4
+            double promedio1 = Problema4.CalcularPromedio(8, 9, 10);
+            Console.WriteLine(promedio1);
+            double promedio2 = Problema4.CalcularPromedio(8, null, 7);
+            Console.WriteLine(promedio2);
+            double promedio3 = Problema4.CalcularPromedio(null, null, null);
+            Console.WriteLine(promedio3);
+            double promedio4 = Problema4.CalcularPromedio(6, -2, 16);
+            Console.WriteLine(promedio4);
         }
     }
 }
