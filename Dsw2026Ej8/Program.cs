@@ -31,6 +31,16 @@
             Console.WriteLine(promedio3);
             double promedio4 = Problema4.CalcularPromedio(6, -2, 16);
             Console.WriteLine(promedio4);
+
+            //Problema 5
+            Sale sale1 = new RetailSale();
+            sale1.Amount = 2000;
+            decimal importe1 = Problema5.ObtenerImporteFinal(sale1);
+            Console.WriteLine(importe1);
+            Sale sale2 = new WholesaleSale();
+            sale2.Amount = 2000;
+            decimal importe2 = Problema5.ObtenerImporteFinal(sale2);
+            Console.WriteLine(importe2);
         }
     }
 }
