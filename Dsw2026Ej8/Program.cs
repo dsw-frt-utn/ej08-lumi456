@@ -4,10 +4,17 @@
     {
         static void Main(string[] args)
         {
+            //Problema 1
             string producto = ProductHelper.ObtenerEtiquetaProducto(1, "Azucar", 1100);
             Console.WriteLine(producto);
             string producto2 = ProductHelper.ObtenerEtiquetaProducto(13, "Pan", 500);
             Console.WriteLine(producto2);
+
+            //Problema 2
+            string venta1 = Problema2.CrearResumenVenta(1, "Azucar", 2, 1100);
+            Console.WriteLine(venta1);
+            string venta2 = Problema2.CrearResumenVenta(2, "Pan", 0, 500);
+            Console.WriteLine(venta2);
         }
     }
 }
