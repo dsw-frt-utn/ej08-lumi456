@@ -41,6 +41,12 @@
             sale2.Amount = 2000;
             decimal importe2 = Problema5.ObtenerImporteFinal(sale2);
             Console.WriteLine(importe2);
+
+            //Problema 6
+            string code1 = Problema6.NormalizarCodigoProducto(" ab 123 x ");
+            Console.WriteLine(code1);
+            string code2 = Problema6.NormalizarCodigoProducto(null);
+            Console.WriteLine(code2);
         }
     }
 }
